@@ -1,0 +1,43 @@
+h1{
+    background-color: orange;
+    height: 300px;
+    width: 300px;
+/* 
+    border-width: 10px;
+    border-style: solid;
+    border-color: blueviolet; */
+
+/* Short Hand For Border  */
+
+    border: 15px solid hotpink;
+    padding: 10px;
+    margin: 10px;
+
+}
+
+
+h2{
+    background-color: aquamarine;
+ 
+    border: 10px solid blue;
+    
+    padding: 10px;
+    padding-left: 60px;
+    /* padding: 10px 20px 30px 40px; */
+    margin: 10px;
+    /* margin-top: 20px; */
+    /* margin: 10px 20px 30px 40px; */
+}
+
+p{
+    background-color: bisque;
+    height: 200px;
+    width: 500px;
+
+
+    border: 10px solid greenyellow;
+    padding: 10px;
+    margin: 10px;
+
+}
+
